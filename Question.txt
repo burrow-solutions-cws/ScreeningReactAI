@@ -1,0 +1,19 @@
+AI + React Screening Test 
+Create an application using the following functionalities.  
+Use Flask for the backend and SQLite for the store. 
+Functionalities Required  
+1. SignUp 
+Add a new user to the database, verify the information, and gather the individual's 
+required data.  
+2. SignIn  
+Verify credentials; if authentication is successful, show the feedback form; if not, 
+handle issues.  
+3. Feedback 
+Obtain user feedback and gather as much information as possible to evaluate the 
+platform experience, such as ratings and comments. 
+4. AI Assesment 
+Using a sample data set, build a model with emotion sentiment analysis to identify 
+sentiment for feedback. Datasource 
+5. Administration 
+Make an administrator login (static admin/admin123) and include sentiment analysis 
+for each user review. Having a dashboard that provides a summary is also beneficial.
